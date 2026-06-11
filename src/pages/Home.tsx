@@ -509,7 +509,7 @@ export default function Home() {
     <div className="prose prose-sm max-w-none space-y-8">
       <div>
         <h2 className="text-3xl font-bold text-foreground mb-4">Terms of Service</h2>
-        <p className="text-muted-foreground text-sm">Last Updated: February 2026</p>
+        <p className="text-muted-foreground text-sm">Last Updated: June 2026</p>
       </div>
 
       <section>
