@@ -76,7 +76,7 @@ const modules: Record<string, ModuleContent> = {
       {
         question: "How are payments handled for completed jobs?",
         answer:
-          "Payments are made between the two individuals that connected through the app. The Business Link app does not take any responsibility for payment exchange. Once a job is marked as taken, it ceases to appear in the Quick Jobs screen, but in the approved applicant(s).",
+          "Payments are made between the two individuals that connected through the app. The Yatolla app does not take any responsibility for payment exchange. Once a job is marked as taken, it ceases to appear in the Quick Jobs screen, but in the approved applicant(s).",
       },
     ],
   },
@@ -293,7 +293,7 @@ export default function Home() {
       <div className="prose prose-sm max-w-none">
         <h2 className="text-3xl font-bold text-foreground mb-4">Help & Support</h2>
         <p className="text-muted-foreground text-lg mb-8">
-          Welcome to Business Link Support. Below you'll find comprehensive help information for each
+          Welcome to Yatolla Support. Below you'll find comprehensive help information for each
           module of our application. Click on any question to expand the answer.
         </p>
       </div>
@@ -343,13 +343,13 @@ export default function Home() {
     <div className="prose prose-sm max-w-none space-y-8">
       <div>
         <h2 className="text-3xl font-bold text-foreground mb-4">Privacy Policy</h2>
-        <p className="text-muted-foreground text-sm">Last Updated: February 2026</p>
+        <p className="text-muted-foreground text-sm">Last Updated: June 2026</p>
       </div>
 
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">1. Introduction</h3>
         <p className="text-muted-foreground">
-          Business Link we, are committed to protecting your privacy. This Privacy
+          In Yatolla, we are committed to protecting your privacy. This Privacy
           Policy explains how we collect, use, disclose, and safeguard your information when you use
           our mobile application and related services.
         </p>
@@ -472,7 +472,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">9. Children's Privacy</h3>
         <p className="text-muted-foreground">
-          Business Link is not intended for users under 18 years old. We do not knowingly collect
+          Yatolla is not intended for users under 18 years old. We do not knowingly collect
           personal information from children. If we become aware of such collection, we will delete
           it immediately.
         </p>
@@ -515,7 +515,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">1. Acceptance of Terms</h3>
         <p className="text-muted-foreground">
-          By downloading and using the Business Link application, you agree to be bound by these
+          By downloading and using Yatolla app, you agree to be bound by these
           Terms of Service. If you do not agree to these terms, you may not use the app.
         </p>
       </section>
@@ -523,7 +523,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">2. User Eligibility</h3>
         <p className="text-muted-foreground">
-          You must be at least 18 years old to use Business Link. By using the app, you represent
+          You must be at least 16 years old to use Yatolla. By using the app, you represent
           and warrant that you meet this requirement and have the legal authority to enter into this
           agreement.
         </p>
@@ -574,7 +574,7 @@ export default function Home() {
             <h4 className="font-semibold text-foreground mb-2">5.2 Quick Jobs</h4>
             <p className="text-muted-foreground mb-2">
               Job posters and workers agree to conduct transactions in good faith. Payment disputes
-              will be mediated by Business Link. Failure to complete agreed-upon work may result in
+              will not be mediated by Yatolla. Failure to complete agreed-upon work may result in
               account suspension.
             </p>
           </div>
@@ -599,8 +599,8 @@ export default function Home() {
           <div>
             <h4 className="font-semibold text-foreground mb-2">5.5 Financial Planning</h4>
             <p className="text-muted-foreground">
-              Information provided is educational only and not financial advice. Consult licensed
-              financial advisors before making investment decisions. Business Link is not liable for
+              Information provided is educational as well as financial advice. Consult licensed
+              financial advisors before making investment decisions. Yatolla is not liable for
               financial losses resulting from app usage.
             </p>
           </div>
@@ -609,7 +609,7 @@ export default function Home() {
             <h4 className="font-semibold text-foreground mb-2">5.6 Properties</h4>
             <p className="text-muted-foreground">
               Property listings must be accurate and legal. Landlords and sellers are responsible for
-              compliance with local housing laws. Business Link does not guarantee transaction
+              compliance with local housing laws. Yatolla does not guarantee transaction
               completion.
             </p>
           </div>
@@ -617,7 +617,7 @@ export default function Home() {
           <div>
             <h4 className="font-semibold text-foreground mb-2">5.7 Tenders</h4>
             <p className="text-muted-foreground">
-              Tender information is provided by issuing organizations. Business Link is not
+              Tender information is provided by issuing organizations. Yatolla is not
               responsible for tender accuracy or fairness. Bidders must comply with tender
               requirements and deadlines.
             </p>
@@ -626,7 +626,7 @@ export default function Home() {
           <div>
             <h4 className="font-semibold text-foreground mb-2">5.8 Vacancies</h4>
             <p className="text-muted-foreground">
-              Job listings are provided by employers. Business Link does not verify employer
+              Job listings are provided by employers. Yatolla does not verify employer
               legitimacy. Applicants should research employers independently before applying.
             </p>
           </div>
@@ -636,20 +636,20 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">6. Payment Terms</h3>
         <p className="text-muted-foreground mb-3">
-          Payments through Business Link are processed securely. By making a payment, you authorize
+          Payments through Yatolla are processed securely. By making a payment, you authorize
           us to charge your payment method. Refund policies vary by module and transaction type.
         </p>
         <ul className="list-disc list-inside space-y-2 text-muted-foreground">
           <li>Premium listings: Non-refundable after purchase</li>
           <li>Job payments: Refundable if job is not completed as agreed</li>
-          <li>Disputed transactions: Reviewed and mediated by Business Link</li>
+          <li>Disputed transactions: Reviewed and mediated by Yatolla</li>
         </ul>
       </section>
 
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">7. Intellectual Property</h3>
         <p className="text-muted-foreground">
-          All content, features, and functionality of Business Link are owned by us or our licensors.
+          All content, features, and functionality of Yatolla are owned by us or our licensors.
           You may not reproduce, distribute, or transmit any content without permission. User-generated
           content remains your property, but you grant us a license to use it for app operations.
         </p>
@@ -658,7 +658,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">8. Limitation of Liability</h3>
         <p className="text-muted-foreground">
-          To the maximum extent permitted by law, Business Link is not liable for indirect,
+          To the maximum extent permitted by law, Yatolla is not liable for indirect,
           incidental, special, or consequential damages arising from app usage. Our total liability
           is limited to the amount you paid for premium services in the past 12 months.
         </p>
@@ -667,7 +667,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">9. Disclaimer of Warranties</h3>
         <p className="text-muted-foreground">
-          Business Link is provided "as is" without warranties of any kind. We do not warrant that
+          Yatolla is provided "as is" without warranties of any kind. We do not warrant that
           the app will be uninterrupted, error-free, or free from viruses. Use at your own risk.
         </p>
       </section>
@@ -675,7 +675,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">10. Indemnification</h3>
         <p className="text-muted-foreground">
-          You agree to indemnify and hold harmless Business Link from any claims, damages, or costs
+          You agree to indemnify and hold harmless Yatolla from any claims, damages, or costs
           arising from your violation of these terms or misuse of the app.
         </p>
       </section>
@@ -696,7 +696,7 @@ export default function Home() {
       <section>
         <h3 className="text-2xl font-semibold text-foreground mb-3">12. Dispute Resolution</h3>
         <p className="text-muted-foreground">
-          Disputes between users or between users and Business Link will be resolved through our
+          Disputes between users or between users and Yatolla will be resolved through our
           in-app mediation process. If unresolved, disputes may be escalated to arbitration or legal
           proceedings as permitted by law.
         </p>
@@ -743,7 +743,7 @@ export default function Home() {
         <div className="container max-w-6xl mx-auto px-4 py-6">
           <div className="flex items-center justify-between mb-6">
             <div>
-              <h1 className="text-3xl font-bold text-foreground">Business Link</h1>
+              <h1 className="text-3xl font-bold text-foreground">Yatolla</h1>
               <p className="text-muted-foreground text-sm">Help, Privacy & Legal</p>
             </div>
           </div>
@@ -778,7 +778,7 @@ export default function Home() {
         <div className="container max-w-6xl mx-auto px-4 py-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-semibold text-foreground mb-3">Business Link</h3>
+              <h3 className="font-semibold text-foreground mb-3">Yatolla</h3>
               <p className="text-muted-foreground text-sm">
                 Your all-in-one platform for business services, employment, and smart shopping in
                 Eswatini.
